@@ -2,6 +2,8 @@
 
 A minimal, progressive-disclosure Semester GPA Calculator built with HTML5, CSS3, Vanilla JavaScript, and LocalStorage.
 
+**Live Demo:** https://gpa-calculator-theta-roan.vercel.app/
+
 ## Files
 
 - `index.html` — Three-stage semantic UI (`Semester Setup`, `Enter Subject Marks`, `Results Page`) and hidden global grading settings dialog.
@@ -30,4 +32,3 @@ Open `index.html` directly in a browser or serve the folder over HTTP:
 ```bash
 python3 -m http.server 8000
 ```
-# GPA-Calculator
